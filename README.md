@@ -1,16 +1,94 @@
-## Hi there 👋
+# Hi 👋, I'm Devesh
 
-<!--
-**devesh95official/devesh95official** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Competitive Programmer | C++ Developer | System Design Enthusiast
 
-Here are some ideas to get you started:
+* 🏆 Competitive Programming Enthusiast
+* 💻 Strong in Data Structures & Algorithms
+* ⚡ Exploring System Design and Distributed Systems
+* 🚀 Interested in Backend Engineering and Scalable Architectures
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🧠 Competitive Programming
+
+### Focus Areas
+
+* Graph Algorithms
+* Dynamic Programming
+* Binary Search
+* Greedy Algorithms
+* Data Structures
+* Number Theory
+* Constructive Algorithms
+
+### Profiles
+
+* Codeforces: https://codeforces.com/profile/devesh95
+* CodeChef: https://www.codechef.com/users/devesh95
+
+---
+
+## ⚙️ Languages & Tools
+
+### Languages
+
+* C++
+* Python
+* JavaScript
+
+### Tools
+
+* Git
+* GitHub
+* Linux
+* VS Code
+
+---
+
+## 🏗️ System Design
+
+Currently learning and exploring:
+
+* Distributed Systems
+* Database Internals
+* Caching
+* Load Balancing
+* Scalability Concepts
+* REST APIs
+* Microservices
+
+---
+
+## 📈 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=devesh95official\&show_icons=true\&theme=github_dark)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=devesh95official\&layout=compact\&theme=github_dark)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=devesh95official\&theme=github-dark-blue)
+
+---
+
+## 📚 Featured Repositories
+
+### DSA
+
+Data Structures, Algorithms, Notes, and Templates.
+
+### System Design
+
+Scalability, Databases, Caching, and Distributed Systems.
+
+### Contest Solutions
+
+Editorial-style solutions and explanations for programming contests.
+
+---
+
+## 📫 Connect
+
+* GitHub: https://github.com/devesh95official
+
+---
+
+> First make it work, then make it fast, then make it scale.
