@@ -1,170 +1,105 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Codeforces+Expert+%E2%80%A2+CodeChef+5%E2%98%85;Competitive+Programmer+%7C+C%2B%2B+Developer;DSA+Mentor+%E2%80%94+I+teach+what+I+practice;First+make+it+work.+Then+fast.+Then+scale." alt="Typing SVG" />
+# Hi, I'm Devesh
 
-# Devesh Singh
+I write C++, do a lot of competitive programming, and teach DSA on the side.
+Lately I've been building a 2D game engine from scratch.
 
-**Competitive Programmer · C++ Developer · DSA Mentor**
-
-Solving hard problems fast, and teaching others to do the same.
-
-<br/>
-
-[![Codeforces](https://img.shields.io/badge/Codeforces-Expert-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white&labelColor=0D1117)](https://codeforces.com/profile/devesh95)
-[![CodeChef](https://img.shields.io/badge/CodeChef-5%20Star-FFBF00?style=for-the-badge&logo=codechef&logoColor=white&labelColor=0D1117)](https://www.codechef.com/users/devesh95)
-[![GitHub](https://img.shields.io/badge/GitHub-devesh95official-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117)](https://github.com/devesh95official)
-
-![Profile Views](https://komarev.com/ghpvc/?username=devesh95official&style=flat-square&color=58A6FF&label=Profile+Views)
+[Codeforces](https://codeforces.com/profile/devesh95) ·
+[CodeChef](https://www.codechef.com/users/devesh95) ·
+[LambdaEngine2D](https://github.com/devesh95official/LambdaEngine2D)
 
 </div>
 
 ---
 
-## 🏆 Competitive Programming
+## What I'm working on
 
-<table>
-<tr>
-<td width="50%" valign="top">
+### [LambdaEngine2D](https://github.com/devesh95official/LambdaEngine2D)
 
-### Ratings
+A 2D game engine in C++20 built on raylib. It started as a small engine for pixel-art games and grew
+into something I can make almost any 2D game with: platformers, shooters, puzzles, roguelikes.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devesh95official/LambdaEngine2D/main/docs/screenshots/platformer.png" width="32%">
+  <img src="https://raw.githubusercontent.com/devesh95official/LambdaEngine2D/main/docs/screenshots/shooter.png" width="32%">
+  <img src="https://raw.githubusercontent.com/devesh95official/LambdaEngine2D/main/docs/screenshots/roguelike.png" width="32%">
+  <img src="https://raw.githubusercontent.com/devesh95official/LambdaEngine2D/main/docs/screenshots/pathar.png" width="32%">
+  <img src="https://raw.githubusercontent.com/devesh95official/LambdaEngine2D/main/docs/screenshots/lantern_run.png" width="32%">
+  <img src="https://raw.githubusercontent.com/devesh95official/LambdaEngine2D/main/docs/screenshots/tetris.png" width="32%">
+</p>
+
+Some things I'm happy with:
+
+- Game state lives in an ECS, and the simulation runs on a fixed tick, so the same input always
+  produces the same game. That made replays, undo, bots and save/load much easier to get right.
+- The renderer sorts and batches everything itself. 50k sprites draw in about 3.6 ms with at most
+  7 draw calls on my M1.
+- Physics handles slopes, one-way platforms, ladders, projectiles and triggers. 10k bodies take
+  about 1.1 ms per tick.
+- Around 1,300 tests, plus 17 example games, from Pong and Tetris up to a puzzle game with
+  24 levels and a turn-based roguelike.
+
+---
+
+## Competitive programming
 
 | Platform | Rank | Rating |
-|:---|:---|:---|
-| **Codeforces** | Expert 🔵 | 1700+ |
-| **CodeChef** | 5 Star ⭐ | 2100+ |
+|---|---|---|
+| [Codeforces](https://codeforces.com/profile/devesh95) | Expert | 1700+ |
+| [CodeChef](https://www.codechef.com/users/devesh95) | 5 star | 2100+ |
 
-</td>
-<td width="50%" valign="top">
+I'm strongest at graphs and DP, and comfortable with binary search, greedy, number theory, trees,
+data structures and constructive problems. In contests I try to get a correct solution down quickly
+and only then think about speeding it up.
 
-### What I'm Known For
+After a contest I usually write up the problems I struggled with, mostly for myself. Writing down
+why an approach works, and not just the code, is what made the patterns stick for me.
 
-- ⚡ Fast, clean implementations under contest pressure
-- 🧮 Strong intuition for **graphs** and **DP**
-- 📝 Editorial-style write-ups that actually explain the *why*
-- 🎯 Turning hard problems into teachable patterns
-
-</td>
-</tr>
-</table>
-
-### Core Strengths
-
-![Graphs](https://img.shields.io/badge/Graph_Algorithms-0D1117?style=flat-square&labelColor=58A6FF&color=0D1117)
-![DP](https://img.shields.io/badge/Dynamic_Programming-0D1117?style=flat-square&labelColor=58A6FF&color=0D1117)
-![Binary Search](https://img.shields.io/badge/Binary_Search-0D1117?style=flat-square&labelColor=58A6FF&color=0D1117)
-![Greedy](https://img.shields.io/badge/Greedy-0D1117?style=flat-square&labelColor=58A6FF&color=0D1117)
-![Data Structures](https://img.shields.io/badge/Data_Structures-0D1117?style=flat-square&labelColor=58A6FF&color=0D1117)
-![Number Theory](https://img.shields.io/badge/Number_Theory-0D1117?style=flat-square&labelColor=58A6FF&color=0D1117)
-![Constructive](https://img.shields.io/badge/Constructive-0D1117?style=flat-square&labelColor=58A6FF&color=0D1117)
-![Trees](https://img.shields.io/badge/Trees-0D1117?style=flat-square&labelColor=58A6FF&color=0D1117)
-
-<details>
-<summary><b>📂 My CP resources & templates (Drive)</b></summary>
-
-<br/>
-
-Notes, templates, and curated problem sets I use and share with mentees:  
-🔗 **[Open the Drive folder](https://drive.google.com/drive/folders/1uix4RrF0Z4lNu2lsMioxQGTRIY7d4smN?usp=sharing)**
-
-Includes C++ competitive templates, topic-wise notes, and a ladder of problems ordered by difficulty.
-
-</details>
+My C++ templates, topic notes and a list of practice problems sorted by difficulty are in
+[this Drive folder](https://drive.google.com/drive/folders/1uix4RrF0Z4lNu2lsMioxQGTRIY7d4smN?usp=sharing).
+Feel free to use them.
 
 ---
 
-## 🎓 DSA Mentoring
+## Mentoring
 
-I mentor people through the jump from *"I know loops"* to *"I can solve a Div 2 C."*
+I teach DSA to people who are just starting out, preparing for interviews, or stuck below Expert on
+Codeforces. The goal is usually the same: get from "I know loops" to "I can solve a Div 2 C".
 
-<table>
-<tr>
-<td width="33%" valign="top" align="center">
-
-**📚 What I teach**
-
-Arrays → Trees → Graphs → DP  
-Complexity analysis  
-Contest strategy & debugging
-
-</td>
-<td width="33%" valign="top" align="center">
-
-**🎯 Who I work with**
-
-Beginners starting DSA  
-Students prepping for interviews  
-CP folks stuck below Expert
-
-</td>
-<td width="33%" valign="top" align="center">
-
-**🛠️ How I teach**
-
-Pattern-first, not problem-first  
-Live problem breakdowns  
-Written editorials & templates
-
-</td>
-</tr>
-</table>
+We go roughly in this order: arrays and basic techniques, then trees, graphs and DP, along with
+complexity analysis and how to approach a contest. I prefer teaching the pattern first and then
+solving problems with it, and I walk through problems live so you can see how I think, not just the
+final answer.
 
 ---
 
-## ⚙️ Tech Stack
+## Learning right now
 
-<div align="center">
+Outside of game dev and contests I'm reading about how backend systems hold up under load:
 
-**Languages**
-
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-
-**Tools & Environment**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-
-</div>
+- **Distributed systems:** replication, consensus, partitioning and what happens when things fail
+- **Databases:** B-trees vs LSM-trees, indexes, transactions, write-ahead logs
+- **Caching:** eviction policies and keeping caches consistent
+- **Load balancing:** L4 vs L7, consistent hashing, health checks
+- **APIs:** REST design, idempotency, rate limiting
 
 ---
 
-## 🏗️ System Design & Backend
+## Tools I use
 
-Currently going deep on how systems hold up when the traffic doesn't stop.
-
-| Area | What I'm exploring |
-|:---|:---|
-| **Distributed Systems** | Consensus, replication, partitioning, failure modes |
-| **Database Internals** | B-trees vs LSM-trees, indexing, transactions, WAL |
-| **Caching** | Eviction policies, cache invalidation, read/write-through |
-| **Load Balancing** | L4 vs L7, consistent hashing, health checks |
-| **APIs & Services** | REST design, idempotency, rate limiting, microservices |
-
----
-
-## 📈 GitHub Stats
-
-<div align="center">
-<br/>
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=devesh95official&theme=github-compact&hide_border=true&bg_color=0D1117&color=58A6FF&line=58A6FF&point=FFFFFF&area=true" alt="Contribution Graph" />
-</div>
+**Languages:** C++, JavaScript
+**Game dev:** raylib, CMake, Ninja
+**Everyday:** Git, Linux, macOS, VS Code
 
 ---
 
 <div align="center">
 
-### Let's connect
+Make it work, then make it fast, then make it scale.
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/devesh95official)
-[![Codeforces](https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/devesh95)
-[![CodeChef](https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white)](https://www.codechef.com/users/devesh95)
-
-<br/>
-
-*"First make it work, then make it fast, then make it scale."*
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:58A6FF&height=100&section=footer" width="100%" alt="footer" />
+[Codeforces](https://codeforces.com/profile/devesh95) ·
+[CodeChef](https://www.codechef.com/users/devesh95) ·
+[GitHub](https://github.com/devesh95official)
 
 </div>
