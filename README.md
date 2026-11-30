@@ -3,11 +3,13 @@
 # Hi, I'm Devesh
 
 I write C++, do a lot of competitive programming, and teach DSA on the side.
-Lately I've been building a 2D game engine from scratch.
+Lately I've been building a 2D game engine from scratch and contributing to open source,
+mostly CNCF, Apache Maven and Jenkins projects.
 
 [Codeforces](https://codeforces.com/profile/devesh95) ·
 [CodeChef](https://www.codechef.com/users/devesh95) ·
-[LambdaEngine2D](https://github.com/devesh95official/LambdaEngine2D)
+[LambdaEngine2D](https://github.com/devesh95official/LambdaEngine2D) ·
+[My pull requests](https://github.com/search?q=author%3Adevesh95official+is%3Apr+is%3Apublic&type=pullrequests&s=created&o=desc)
 
 </div>
 
@@ -39,6 +41,39 @@ Some things I'm happy with:
   about 1.1 ms per tick.
 - Around 1,300 tests, plus 17 example games, from Pong and Tetris up to a puzzle game with
   24 levels and a turn-based roguelike.
+
+---
+
+## Open source
+
+I've been contributing to cloud-native and Java build tooling projects, with the aim of applying
+to LFX Mentorship and GSoC. So far it's small, focused fixes: bugs, flaky tests, moving off
+deprecated APIs, and docs that had drifted from the code.
+
+**Kubernetes and CNCF**
+
+- [kcp](https://github.com/kcp-dev/kcp/pull/4582): wait for API readiness in the garbage collector e2e test
+- [Crossplane docs](https://github.com/crossplane/docs/pull/1175): document categories in XRD names and claimNames
+- [function-sequencer](https://github.com/crossplane-contrib/function-sequencer/pull/229): skip Usages for observed resources without a name
+- [Dapr docs](https://github.com/dapr/docs/pull/5515): remove an empty resiliency page and fix the link to it
+- [Notary Project tspclient-go](https://github.com/notaryproject/tspclient-go/pull/48): make `TestVerify` check tokens at a fixed time
+- [Metal3 CAPM3](https://github.com/metal3-io/cluster-api-provider-metal3/pull/3921): keep non-Go-module bumps in the release notes
+- [Konveyor tackle2-ui](https://github.com/konveyor/tackle2-ui/pull/3748): fix the capitalization of the generator saved toast
+- [Open Cluster Management docs](https://github.com/open-cluster-management-io/open-cluster-management-io.github.io/pull/585): use the right feature-gate key in the ClusterProfile guide
+- [Prometheus textfile collector scripts](https://github.com/prometheus-community/node-exporter-textfile-collector-scripts/pull/284): strip trailing commas from numeric values in `md_info_detail.sh`
+
+**Apache Maven**
+
+- [maven-enforcer](https://github.com/apache/maven-enforcer/pull/1097): read report plugins from the model in `RequireSameVersions`
+- [maven-dependency-tree](https://github.com/apache/maven-dependency-tree/pull/170): use `getRemoteProjectRepositories()` in the collector builder
+- [maven-resolver-ant-tasks](https://github.com/apache/maven-resolver-ant-tasks/pull/220): replace the deprecated `ModelSource` with `ModelSource2`
+
+**Jenkins**
+
+- [lockable-resources-plugin](https://github.com/jenkinsci/lockable-resources-plugin/pull/1146): show resource names instead of raw editor keys
+- [gravatar-plugin](https://github.com/jenkinsci/gravatar-plugin/pull/242): replace the gravatar4java dependency with a small built-in URL builder
+
+[All my pull requests →](https://github.com/search?q=author%3Adevesh95official+is%3Apr+is%3Apublic&type=pullrequests&s=created&o=desc)
 
 ---
 
@@ -88,8 +123,9 @@ Outside of game dev and contests I'm reading about how backend systems hold up u
 
 ## Tools I use
 
-**Languages:** C++, JavaScript
+**Languages:** C++, Go, Java, JavaScript
 **Game dev:** raylib, CMake, Ninja
+**Open source:** Kubernetes, Maven, Jenkins, GitHub Actions
 **Everyday:** Git, Linux, macOS, VS Code
 
 ---
@@ -100,6 +136,6 @@ Make it work, then make it fast, then make it scale.
 
 [Codeforces](https://codeforces.com/profile/devesh95) ·
 [CodeChef](https://www.codechef.com/users/devesh95) ·
-[GitHub](https://github.com/devesh95official)
+[Pull requests](https://github.com/search?q=author%3Adevesh95official+is%3Apr+is%3Apublic&type=pullrequests&s=created&o=desc)
 
 </div>
