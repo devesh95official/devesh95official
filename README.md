@@ -10,7 +10,7 @@ I like bugs you can pin down by checking a program against its spec or against a
 
 **[Spike](https://github.com/riscv-software-src/riscv-isa-sim)**, the RISC-V simulator
 
-- [#2707](https://github.com/riscv-software-src/riscv-isa-sim/pull/2707): I ran the pseudocode from the draft packed-SIMD spec against Spike on about 1.5 million inputs and found five instructions that gave wrong results. Four mishandled large right shifts, and one skipped a saturation step.
+- [#2707](https://github.com/riscv-software-src/riscv-isa-sim/pull/2707): I ran the pseudocode from the draft packed-SIMD spec against Spike on about 1.5 million inputs and found five instructions whose results didn't match. Four needed updating after the spec changed how large right shifts work, and one skipped a saturation step.
 - [#2704](https://github.com/riscv-software-src/riscv-isa-sim/pull/2704): I compared Spike's disassembler with LLVM's and found instructions printing the wrong immediate, some off by 1 and some off by 32.
 
 **[gem5](https://github.com/gem5/gem5)**, the computer architecture simulator
